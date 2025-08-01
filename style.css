@@ -1,0 +1,175 @@
+
+/* Navbar Styles */
+body {
+    zoom: 80%; /* Default zoom level */
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f3f7f3; /* Soft Green Background */
+    color: #333;
+}
+
+nav {
+    background: linear-gradient(45deg, #228B22, #6B8E23); /* Gradient Green */
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+nav .logo {
+    display: flex;
+    align-items: center;
+}
+
+nav .logo img {
+    height: 50px;
+    margin-right: 15px;
+}
+
+nav .logo span {
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    margin: 0 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f3f7f3; /* Soft Green Background */
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    color: #2a7c3d; /* Green */
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+/* Table Styles */
+.table-container {
+    padding: 20px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+    background-color: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+table th, table td {
+    padding: 14px 16px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+table th {
+    background-color: #228B22; /* Green Header */
+    color: white;
+    font-size: 14px;
+}
+
+table tr:nth-child(even) {
+    background-color: #f8f8f8;
+}
+
+table tr:hover {
+    background-color: #eef5ee; /* Soft Highlight */
+}
+
+/* Form Styles */
+form {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+input[type="date"] {
+    padding: 10px;
+    border: 1px solid #228B22;
+    border-radius: 5px;
+    margin: 0 10px;
+    font-size: 14px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 14px;
+    border: none;
+    border-radius: 5px;
+    background-color: #FF9800; /* Orange */
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #E67E22; /* Darker Orange */
+}
+
+/* Footer Styles */
+footer {
+    background-color: #2a7c3d; /* Dark Green */
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+footer a{
+    text-decoration: none;
+    color: #fff;
+}
+
+footer a:hover
+{
+    color: blue;
+}
+
+table th, table td a
+{
+    text-decoration: none;
+    font: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    table th, table td {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    input[type="date"] {
+        font-size: 12px;
+    }
+
+    button {
+        font-size: 12px;
+        padding: 8px 16px;
+    }
+}

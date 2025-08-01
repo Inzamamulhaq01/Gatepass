@@ -1,0 +1,27 @@
+-- Create a table for employees (if needed)
+CREATE TABLE employees (
+    company_id varchar(30) PRIMARY KEY, 
+    name VARCHAR(255) NOT NULL,
+    phone_number VARCHAR(15),
+    company_name VARCHAR(255) NOT NULL
+);
+
+-- Create a table for vehicles with status and other details
+CREATE TABLE vehicles (
+    vehicle_id INT AUTO_INCREMENT PRIMARY KEY,
+   company_id varchar(30)
+    vehicle_number VARCHAR(50) NOT NULL,
+    vehicle_type VARCHAR(50),
+    goods_type VARCHAR(255),
+    goods_quantity INT,
+    goods_desc VARCHAR(255),
+    status ENUM('No Check-in', 'Checked-in', 'Checked-out') DEFAULT 'No Check-in',
+    auth_code VARCHAR(255), -- To store QR code auth string
+    check_in_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    check_out_date TIMESTAMP NULL,
+ check_in_time TIMESTAMP DEFAULT CURRENT_TIMESTAMP, 
+    check_out_time TIMESTAMP NULL, 
+    driver_name VARCHAR(255),
+    driver_phone_number VARCHAR(15),
+    FOREIGN KEY (employee_id) REFERENCES employees(employee_id)
+);
